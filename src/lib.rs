@@ -504,7 +504,7 @@ impl<C, T, S> Block<C, T, S> {
 }
 
 fn space(width: usize) -> impl Display {
-    from_fn(move |f| write!(f, "{:width$}", ""))
+    " ".repeat(width)
 }
 
 macro_rules! width {
